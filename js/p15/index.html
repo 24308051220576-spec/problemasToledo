@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estacionamiento</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Estacionamiento</h1>
+    </header>
+
+    <h2>Calcular costo de estacionamiento</h2>
+
+    <form id="formulario" class="form">
+        <label for="uso">hora de uso :</label>
+        <input type="number" id="uso" name="uso" step="1" required />
+
+        <label for="precio">precio por hora:</label>
+        <input type="number" id="precio" name="precio" step="1" required />
+
+        <button type="submit">Calcular</button>
+        <div id="resultado"></div>
+        
+    </form>
+
+    <img src="https://th.bing.com/th/id/OIP.1PxvsqypnWGz-2PIDbN7mQHaE8?w=247&h=180&c=7&r=0&o=5&pid=1.7" alt="imagen" id="imagen">
+
+    <script src="main.js"></script>  
+</body>
+</html>

@@ -1,0 +1,49 @@
+.header {
+    background-color:#21BCFF;
+    padding: 10px;
+    text-align: center;
+    color: black;
+    font-size: 24px;
+}
+
+.form {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #21BCFF;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form label {
+    display: block;        /* ← hace que el label ocupe toda la línea */
+    margin-bottom: 8px;    /* espacio entre label e input */
+}
+
+.form input {
+    display: block;        /* input también en línea nueva */
+    width: 100%;
+    max-width: 300px;
+    padding: 8px;
+    margin-bottom: 12px;
+}
+
+.form button {
+    display: block;
+    padding: 10px 20px;
+    background-color: #21BCFF;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: underline;
+    color:black;
+    width: 100%;
+}
+
+#imagen {
+    display: block;
+    margin: 20px auto;
+    max-width: 80%;
+    height: auto;
+}

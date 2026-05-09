@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PONDERACION</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>PROMEDIO POR PONDERACION</h1>
+    </header>
+
+    <h2>Calculadora de promedio por ponderación</h2>
+    <p id="FinalPrice">
+        parcial 1 - 25% <br/>
+        parcial 2 - 25% <br/>
+        parcial 3 - 50%
+    </p>
+    <form id="formulario" class="form">
+        <label for="parcial1">Ingrese promedio del parcial 1:</label>
+        <input type="number" id="parcial1" name="parcial1" step="0.01" required />
+
+        <label for="parcial2">Ingrese promedio del parcial 2:</label>
+        <input type="number" id="parcial2" name="parcial2" step="0.01" required />
+
+        <label for="parcial3">Ingrese promedio del parcial 3:</label>
+        <input type="number" id="parcial3" name="parcial3" step="0.01" required />
+
+        <button type="submit">Calcular</button>
+
+        <div id="resultado"></div>
+    </form>
+
+    <img src="https://th.bing.com/th/id/OIP.tqxynbCjsRY3167XW2-oUwHaEK?w=300&h=180&c=7&r=0&o=5&pid=1.7" alt="imagen" id="imagen">
+
+    <script src="main.js"></script>  
+</body>
+</html>

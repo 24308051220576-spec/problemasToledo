@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuadrado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Calcula el Area</h1>
+    </header>
+
+    <h2>Calculadora de area de un cuadrado</h2>
+    <p id="FinalPrice">
+        Calculadora de area de un cuadrado
+        <br/> Area = Lado x Lado
+    </p>
+    <form id="formulario" class="form">
+        <label for="lado">Ingrese el lado (m):</label>
+        <input type="number" id="lado" name="lado" step="0.01" required />
+
+        <button type="submit">Calcular</button>
+
+        <div id="resultado"></div>
+    </form>
+
+    <img src="https://th.bing.com/th/id/OIP._-tNwuCGn_KxYfD72_1SVQHaF7?w=220&h=180&c=7&r=0&o=5&pid=1.7" alt="imagen" id="imagen">
+
+    <script src="main.js"></script>  
+</body>
+</html>

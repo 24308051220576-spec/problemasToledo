@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastos Viaje</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Gastos   </h1>
+    </header>
+
+    <h2>Calcular todos los gastos </h2>
+    
+    <form id="formulario" class="form">
+        <label for="precio">Ingrese el precio del hotel:</label>
+        <input type="number" id="precio" name="precio" step="0.01" required />
+
+        <label for="dias">Ingrese los días de hotel:</label>
+        <input type="number" id="dias" name="dias" step="0.01" required />
+
+        <label for="sueldo">Ingrese gastos diarios en comida:</label>
+        <input type="number" id="sueldo" name="sueldo" step="0.01" required />
+
+        <div id="resultado"></div>
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    <img src="https://th.bing.com/th/id/OIP.fzxIwBdJwff33HxDLlphxgHaFp?w=238&h=181&c=7&r=0&o=5&pid=1.7" alt="imagen" id="imagen">
+
+    <script src="main.js"></script>  
+</body>
+</html>

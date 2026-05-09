@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricidad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Potencia y Voltaje</h1>
+    </header>
+
+    <h2>Calculadora de potencia eléctrica</h2>
+    <p id="FinalPrice">
+        Calculadora de potencia y voltaje
+        <br/> Potencia = Voltaje x Corriente
+        <br/> Voltaje = Potencia / Corriente
+    </p>
+    <form id="formulario" class="form">
+        <label for="corriente">Ingrese la corriente (A):</label>
+        <input type="number" id="corriente" name="corriente" step="0.01" required />
+
+        <label for="voltaje">Ingrese el voltaje (V):</label>
+        <input type="number" id="voltaje" name="voltaje" step="0.01" required />
+
+        <button type="submit">Calcular</button>
+
+        <div id="resultado"></div>
+    </form>
+
+    <img src="https://th.bing.com/th/id/OIP.V0FN7jzS1ouFgLsh9o8UPgHaFj?w=244&h=183&c=7&r=0&o=5&pid=1.7" alt="imagen" id="imagen">
+
+    <script src="main.js"></script>  
+</body>
+</html>

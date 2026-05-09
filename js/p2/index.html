@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luz y Sombras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+    <header class="header">
+        <h1>CLS</h1>
+    </header>
+
+    <h2>Calculadora de Consumo de energia</h2>
+    <p id ="ConsumeEnergy">Ingrese su consumo de energia en kWh para calcular el costo correspondiente según las tarifas de CLS.
+        <br/>
+        $5 por kWh.
+
+    </p>
+    <form id="formulario" class="form">
+        <label for="consumo">Ingrese su consumo de energia en kWh:</label>
+        <input type="number" id="consumo" name="consumo" step="0.01" required />
+
+        <div id="resultado"></div>
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsTMtH_71hD9JMQxcMArnBYqSANdQbr1syhw&s">
+
+
+    <script src="main.js"></script>  
+</body>
+</html>
